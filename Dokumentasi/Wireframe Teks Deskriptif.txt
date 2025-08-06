@@ -1,0 +1,2457 @@
+  Wireframe Teks Deskriptif
+
+
+
+  SIDEBAR FINAL (Untuk Semua Role - Tampil, Akses Tergantung Role)
+  PROFIL PENGGUNA
+
+
+  Foto Profil
+  ID: [G/P/A]-2025-XXXX
+  Nama: [Nama User atau "Guest"]
+
+
+  MENU UTAMA
+
+
+  Dashboard
+  Info PTN
+  Berita & Kegiatan
+  Tryout
+  History Test
+  Laporan Nilai
+  Raport
+  Rekomendasi Jurusan & PTN
+  Video
+  Latihan Soal
+
+
+  MENU ADMIN
+
+  Manajemen User & Pengguna ← *Admin only*
+  Manajemen Kelas    ← *Admin only*
+  Analisis Jawaban     ← *Admin only*
+
+
+  Akses Per Role
+Menu              Belum Login Guest Premium Admin
+Dashboard 
+Info PTN 
+Berita & Kegiatan 
+Tryout                     * 
+History Test                  * 
+Laporan Nilai                 * 
+Raport                      *         Rekomendasi Jurusan & PTN          *         Video                      * 
+Latihan Soal                   *         Manajemen User & Pengguna                  Manajemen Kelas                         Analisis Jawaban 
+*akses terbatas (preview atau tidak full fitur)
+
+Berikut adalah wireframe deskriptif teks lengkap untuk halaman Dashboard beserta sidebar- nya, yang menyesuaikan tampilan dan akses untuk keempat role: Belum Login, Guest, Premium, dan Admin.
+
+
+  STRUKTUR UMUM (Semua Role)
+┌─────────────────────────────────────────────────────────────┐
+│         HEADER                               │
+└─────────────────────────────────────────────────────────────┘
+┌──────────────┬──────────────────────────────────────────────┐
+│   SIDEBAR   │     KONTEN UTAMA                   │
+└──────────────┴──────────────────────────────────────────────┘
+
+
+  SIDEBAR (Umum untuk Semua Role)
+  [Foto Profil atau Avatar Default] ID: [G/P/A]-2025-XXXX
+Nama: [Nama Pengguna / Guest]
+MENU LAIN
+…..
+
+
+  KONTEN UTAMA PER ROLE
+
+
+1.  Belum Login
+  Dashboard (Belum Login)
+
+
+•  Sambutan & tagline bimbel
+> "Selamat datang di [Nama Bimbel], belajar efektif untuk masa depan cerah!"
+
+•  Banner Promosi
+> Ilustrasi motivasi belajar / promo "Gabung Sekarang!"
+
+
+•  Ringkasan Fitur Bimbel:
+- Tryout UTBK
+- Latihan Soal
+- Video Belajar
+- Analisis Nilai & Rekomendasi PTN
+
+
+•  Tombol CTA:
+[Login Sekarang] [Coba Sebagai Guest]
+
+
+•  Info PTN Singkat
+- UI: 72.000 Pendaftar, Daya Tampung 1.500
+- UGM: 68.000 Pendaftar, Daya Tampung 1.600
+
+
+•  Berita & Kegiatan
+- "Tryout Nasional akan dimulai 1 Juni!"
+- "Webinar SNBT minggu depan, daftar sekarang"
+
+
+2.  Guest
+  Dashboard (Guest)
+
+
+•  Sambutan
+
+> "Hai Guest! Yuk, mulai uji kemampuanmu di tryout kami."
+
+
+•  Banner Info Tryout
+> "Coba Tryout Gratis! (Akses Terbatas)"
+
+
+•  Fitur Guest:
+- Coba 1x Tryout
+- Akses Video & Latihan Soal terbatas
+- Tidak ada laporan nilai lengkap
+
+
+•  Tombol:
+[Upgrade ke Premium]
+
+
+•  Preview Info PTN
+- UNPAD, UNAIR, UNDIP (Ringkasan 1 kalimat)
+
+
+•  Preview Berita
+- Artikel terbaru (1 kalimat + tombol "Lihat Semua")
+
+
+3.  Premium
+  Dashboard (Premium)
+
+
+•  Sambutan
+> "Selamat Datang, Dinda! Tetap semangat belajar untuk masa depan  "
+
+•  Info Status Premium
+> "Akun Premium aktif hingga 30 Sep 2025"
+
+
+•  Tryout Tersedia
+- Tryout 1 – Matematika Saintek → [Ikuti Sekarang]
+- Tryout 2 – TPS UTBK → [Ikuti Sekarang]
+
+
+•  Ringkasan Aktivitas
+- Nilai rata-rata: 77,3
+- Tryout diikuti: 12 Tryout
+- Rekomendasi Jurusan: Teknik Informatika, Statistika
+
+
+•  Notifikasi
+- "Ada Tryout Baru minggu ini! Jangan lewatkan."
+
+
+•  Berita Terbaru
+- 2 artikel preview + tombol [Lihat Semua]
+
+
+•  Info PTN Unggulan
+- Highlight: ITB & UI – minat tinggi siswa premium
+
+
+4.  Admin
+  Dashboard (Admin)
+
+
+•  Sambutan Admin
+
+> "Halo Admin Rizal, selamat datang di panel kontrol sistem  "
+
+
+•  Statistik Umum (dalam bentuk kartu atau grafik):
+- Total pengguna aktif hari ini: 1.238
+- Total akun guest: 3.470
+- Total akun premium: 820
+- Tryout aktif: 5
+
+
+•  Sticky Notes
+- [✔] Update Pembahasan TPS Tryout 3
+- [  ] Siapkan Tryout Minggu Ini
+- [  ] Upload Video Baru – Biologi
+
+Berikut adalah update lengkap wireframe halaman Tryout untuk semua role (Guest, Premium, dan Admin) setelah penambahan dua fitur penting khusus untuk admin:
+
+
+  STRUKTUR UMUM HALAMAN TRYOUT (Semua Role)
+•  Sidebar kiri: Semua menu tetap tampil sesuai akses.
+•  Header atas: Judul Tryout, untuk admin ada tombol:
+o [+ Tambah Tryout]
+•  Konten utama: Daftar kartu tryout dalam bentuk grid.
+
+
+  TAMPILAN KARTU TRYOUT (Per Role)
+  GUEST & PREMIUM
+┌────────────────────────────────────────────┐
+│   Paket: Tryout TPS SNBT 2025    │
+│   Periode: 21–25 Mei 2025     │
+│   Total Soal: 90 |   120 Menit    │
+│   Tipe Waktu: Blocktime      │
+│   Status:   Belum Dikerjakan /   Selesai │
+├────────────────────────────────────────────┤
+│        Mulai Tryout   │
+└────────────────────────────────────────────┘
+•  Guest: Maksimal 1 tryout dapat diakses, lainnya dikunci dengan badge  .
+•  Premium: Semua tryout dapat diklik, popup muncul untuk detail dan konfirmasi.
+
+
+  ADMIN
+┌────────────────────────────────────────────┐
+
+│   Paket: Tryout TPS SNBT 2025    │
+│   Periode: 21–25 Mei 2025     │
+│   Total Soal: 90 |   120 Menit    │
+│   Tipe Waktu: Blocktime      │
+│   Status:   Dipublikasikan /   Draft  │
+├────────────────────────────────────────────┤
+│   Edit   Hapus      Publish │
+└────────────────────────────────────────────┘
+•  Menekan "Publish" membuka popup lanjutan (lihat bawah).
+•  "Edit" dan "Hapus" untuk mengubah atau menghapus paket tryout.
+
+
+  POPUP: MULAI TRYOUT (Semua Role, selain admin)
+  DETAIL TRYOUT: Tryout TPS SNBT 2025
+
+
+  Nama Paket  : Tryout TPS SNBT 2025
+  Periode   : 21–25 Mei 2025
+
+
+  Subtes:
+• Penalaran Umum     – 20 soal – 30 menit
+• Pemahaman Bacaan    – 15 soal – 25 menit
+• Pengetahuan Kuantitatif  – 15 soal – 25 menit
+• Pengetahuan & Pemahaman Umum – 40 soal – 40 menit
+
+
+  Total Soal  : 90 Soal
+  Total Waktu  : 120 Menit
+
+  Tipe Waktu  : Blocktime / Normal Time
+
+
+  Aturan Pengerjaan:
+- Tidak boleh keluar halaman
+- 1x kesempatan
+- Soal dan jawaban diacak
+- Screenshot memunculkan peringatan
+
+
+  Kode Akses (jika diperlukan): [       ] ← input field
+
+  [Mulai Tryout]   [Batal]
+
+Berikut adalah susunan lengkap dan terstruktur dari wireframe halaman manajemen tryout oleh admin, mencakup:
+1. Halaman Daftar Tryout
+2. Popup Tambah Paket Tryout
+3. Popup Publish Tryout
+4. Halaman Edit Paket Tryout
+5. Popup Tambah Subtes
+6. Halaman Edit Subtes
+
+
+Berikut adalah wireframe deskriptif KONTEN UTAMA SAJA dari halaman Daftar Paket Tryout – Role Admin, menampilkan beberapa paket tryout dalam bentuk kartu (card), termasuk satu paket kosong yang baru dibuat dan belum memiliki detail lengkap:
+
+
+  KONTEN UTAMA –  Daftar Paket Tryout (Admin)
+  Judul Halaman:  Daftar Paket Tryout
+  Tombol Aksi Utama: [+ Tambah Paket Tryout] (pojok kanan atas)
+
+
+  Daftar Kartu Tryout (Grid 2–3 kolom, tergantung lebar layar)
+┌────────────┬────────────┬────────────┐
+│    │    │    │
+│ Tryout 1 │ Tryout 2 │ Tryout 3 │
+│ (TPS 1) │ (Campuran) │ (Kosong) │
+│    │    │    │
+└────────────┴────────────┴────────────┘ 1⃣ Kartu Tryout Lengkap – Tryout TPS 1
+┌──────────────────────────────────────────────────────────────┐
+│   Judul Paket: Tryout TPS 1           │
+
+│   Periode: 21–25 Mei 2025            │
+│   Tipe Tryout: Blocktime – SNBT          │
+│   Subtes: PU, PBM, Literasi, Numerasi        │
+│   Dibuat oleh: Admin             │
+│   Status:   Published             │
+│   Total Peserta: 86             │
+│                    │
+│   [  Lihat Detail] [  Edit] [  Hapus] [  Publikasi Ulang] │
+└──────────────────────────────────────────────────────────────┘
+
+
+2⃣ Kartu Tryout Lengkap – Tryout Campuran 2
+┌──────────────────────────────────────────────────────────────┐
+│   Judul Paket: Tryout Campuran 2         │
+│   Periode: 10–15 Mei 2025            │
+│   Tipe Tryout: Normal Time – SNBT + Skolastik     │
+│   Subtes: PU, Literasi, Penalaran Matematika     │
+│   Dibuat oleh: Admin2             │
+│   Status:   Belum Publish            │
+│   Total Peserta: 0              │
+│                    │
+│   [  Lihat Detail] [  Edit] [  Hapus] [  Publish]   │
+└──────────────────────────────────────────────────────────────┘
+
+
+3⃣ Kartu Tryout Kosong – (Baru Dibuat, Belum Diisi)
+┌──────────────────────────────────────────────────────────────┐
+
+│   Judul Paket: Belum Diisi           │
+│   Status: Draft               │
+│   Keterangan: Data belum lengkap         │
+│   Periode: –                │
+│   Tipe Tryout: –               │
+│   Subtes: –                │
+│   Dibuat oleh: Admin             │
+│   Total Peserta: –              │
+│                    │
+│   [  Lengkapi Detail] [  Hapus]         │
+└──────────────────────────────────────────────────────────────┘
+
+
+  2. Popup Publish Tryout
+Saat tombol  Publish ditekan pada kartu tryout:
+┌──────────────────────────────────────────────────────┐
+│   Publish Tryout           │
+├──────────────────────────────────────────────────────┤
+│   Pilih Kelas:            │
+│ [✓] Kelas A [✓] Kelas B [ ] Kelas C    │
+│   Periode Tayang Tryout:         │
+│ Dari: [Tanggal] [Jam]         │
+│ Sampai: [Tanggal] [Jam]         │
+├──────────────────────────────────────────────────────┤
+│   [Publish]   [Cancel]         │
+└──────────────────────────────────────────────────────┘
+
+
+  3. Popup Tambah Paket Tryout
+Saat klik tombol [+ Tambah Paket Tryout]:
+┌────────────────────────────────────────────────────┐
+│   Tambah Paket Tryout         │
+├────────────────────────────────────────────────────┤
+│   Judul/Nama Paket  [               ] │
+│   Tipe Waktu:            │
+│  ◉ Blocktime – Tidak bisa pindah subtes   │
+│  ◯ Normal – Bisa pindah antar subtes    │
+│   Periode Tryout:          │
+│  Mulai: [Tanggal] [Jam]       │
+│  Berakhir: [Tanggal] [Jam]       │
+├────────────────────────────────────────────────────┤
+│   [Buat Paket]   [Cancel]       │
+└────────────────────────────────────────────────────┘
+  Catatan: Setelah Buat Paket diklik, kartu tryout baru otomatis muncul di daftar.
+
+
+  4. Halaman Edit Paket Tryout – Role: Admin
+
+
+  STRUKTUR LAYOUT UTAMA
+┌────────────────────────────────────────────────────────────────────────────┐
+│           HEADER (Topbar)          │
+├────────────────────────────────────────────────────────────────────────────
+┤
+
+│   SIDEBAR (kiri)      │      KONTEN UTAMA (kanan)   │
+│                  │                         │
+│ [Foto Admin]         │   Edit Paket Tryout: "Tryout TPS 1"   │
+│ Role: Administrator      │   Tipe: Blocktime – SNBT       │
+│                 │   Periode: 21–25 Mei 2025       │
+│ ▸ Dashboard      │               │
+│ ▸ Tryout       │   Daftar Subtes:         │
+│ ▸ History Tes      │               │
+│ ▸ Grafik Nilai     │ ┌────────────────────────────────────────┐ │
+│ ▸ Laporan Nilai     │ │   [+ Tambah Subtes] (pojok kanan atas) │ │
+│ ▸ Analisis Soal    │ └────────────────────────────────────────┘ │
+│ ▸ Monitoring      │               │
+│ ▸ Kelola User & Kelas   │   Tabel Subtes:         │
+├────────────────────────────────────────────────────────────────────────────
+┤
+│           FOOTER             │
+│ © 2025 Bimbel Cerdas | Edit Paket Tryout           │
+└────────────────────────────────────────────────────────────────────────────┘
+
+
+  TABEL SUBTES DALAM PAKET TRYOUT
+Tabel Subjek/Subtes – Jika Sudah Ada Subtes
+No Nama Subjek/Subtes        Jumlah Soal Waktu (mnt) Aksi
+1  Penalaran Matematika        30      30        Edit   Hapus
+2  Pemahaman Bacaan & Menulis    25      25        Edit   Hapus
+
+No Nama Subjek/Subtes        Jumlah Soal Waktu (mnt) Aksi
+3  Pengetahuan & Pemahaman Umum 20      20        Edit   Hapus
+
+
+  Tabel Subjek/Subtes – Jika Belum Ada Subtes
+No Nama Subjek/Subtes      Jumlah Soal Waktu (mnt) Aksi
+-  Belum ada subtes ditambahkan
+
+
+  Catatan Penting:
+Data pada tabel ini akan digunakan ulang untuk:
+•  Card detail tryout di halaman Tryout (lihat daftar subtes per paket).
+•  Popup info tryout yang muncul sebelum siswa mengerjakan tryout.
+
+
+  TOMBOL "TAMBAH SUBTES"
+•  Lokasi: Pojok kanan atas area tabel.
+•  Fungsi: Membuka modal input subtes baru.
+Tombol      Fungsi
+[+ Tambah Subtes] Membuka popup/modal untuk input nama subjek dan waktu pengerjaan
+
+
+  KETERANGAN AKSI TABEL
+Ikon   Fungsi
+  Edit  Mengubah nama subtes dan waktu pengerjaan
+  Hapus Menghapus subtes dari paket tryout
+
+
+  FOOTER (BAWAH HALAMAN)
+
+Elemen Footer         Fungsi
+© 2025 Bimbel Cerdas    Informasi hak cipta
+Navigasi Tambahan (opsional) Kembali ke daftar tryout atau dashboard admin
+
+
+  5. Popup Tambah Subtes – Role: Admin
+┌────────────────────────────────────────────┐
+│     Tambah Subtes ke Paket    │
+├────────────────────────────────────────────┤
+│   Nama Subtes          │
+│ [                   ]     │
+│   Waktu Pengerjaan (menit)     │
+│ [       ] menit        │
+│              │
+│  Jumlah soal akan otomatis terhitung  │
+│ setelah Anda menambahkan soal di dalam │
+│  halaman edit subtes.      │
+├────────────────────────────────────────────┤
+│     [  Cancel] [  Buat]   │
+└────────────────────────────────────────────┘
+
+
+  6. Halaman Edit Subtes – Role: Admin
+  Judul Halaman: Edit Subtes – "Penalaran Matematika"
+
+
+  Form Tambah Soal (muncul setelah klik [+ Tambah Soal]):
+• Dropdown Tipe Soal: PG | Essay | Checkbox
+
+• Textarea Deskripsi Soal (TinyMCE)
+• Field Dinamis Sesuai Tipe:
+- PG:
+• Input A–E
+• Pilih kunci jawaban (radio/dropdown)
+- Essay:
+• Textbox jawaban
+- Checkbox:
+• Input opsi
+• Centang yang benar
+
+
+  Tombol [Tambah Soal]
+
+
+  Tabel Soal yang Sudah Dibuat:
+No Tipe Soal Deskripsi Jawaban Aksi
+1  PG    ...    C 
+2  Isian   ...    Jawaban 
+3 Checkbox ...    A, C 
+
+
+Petunjuk:
+
+
+  Tombol Aksi Global:
+[  Batal Buat Subtes] [  Create Subtes]
+
+
+
+
+  Wireframe Teks Deskriptif – Halaman Pengerjaan Tryout Versi Final v2 – Dengan Jawaban Adaptif & Timer per Subtes
+
+  Struktur Layout Umum (Header + Dua Kolom)
++===========================================================================+
+| [  Logo Bimbel]    Sisa Waktu Subtes: 00:29:57    Ahmad – TRY1234 |
++===========================================================================+
+| [ SIDEBAR SOAL & INFO TRYOUT ]  | [ KONTEN UTAMA – SOAL & JAWABAN ]  |
++                +                 +
+
+
+  HEADER – Informasi Ujian & Identitas Peserta Elemen      Fungsi
+  Logo Bimbel Navigasi ke halaman utama (non-aktif selama ujian berlangsung)
+
+  Timer Subtes Menampilkan sisa waktu subtes aktif, berubah warna (  ) saat < 10 menit
+  Identitas   Menampilkan nama peserta dan kode tryout
+
+
+  SIDEBAR – Info Tryout, Mapel, dan Navigasi Soal Elemen Sidebar    Deskripsi
+  Judul Tryout    Contoh: Tryout SNBT Nasional 2025
+  Info Mapel Aktif  Contoh: Penalaran Umum (subtes yang sedang aktif)
+
+  Navigasi Soal    Grid soal: [ 1 ] [ 2 ] [ 3 ] … [30]
+Status Jawaban      Dijawab   Abu: Belum Dijawab   Kuning: Ditandai Review
+
+Elemen Sidebar    Deskripsi
+  Tipe Waktu Subtes Ditentukan saat pembuatan paket: Blocktime atau Normal
+
+
+  KONTEN UTAMA – Tampilan Soal & Jawaban Struktur 3 Bagian Utama Kontainer Soal:
++                                +
+|   HEADER SOAL                  |
+| Subtes: Penalaran Umum – Soal 5 dari 30         |
+| [   Zoom In ] [   Zoom Out ]            |
++                                +
+|   DESKRIPSI SOAL                 |
+| (Scrollable jika panjang)              |
+| Contoh: Seorang siswa membaca 4 buku dalam seminggu...    |
++                                +
+|   PILIHAN JAWABAN                 |
+| - ( ) Pilihan Ganda – urutan acak tiap siswa        |
+| - [ ] Checkbox – multi-jawaban, urutan acak tiap siswa    |
+| - [            ] Essay – input isian         |
++                                +
+
+
+  Tombol Navigasi Soal
+Tombol       Keterangan
+  Soal Sebelumnya Navigasi ke soal sebelumnya (nonaktif jika soal pertama)
+  Soal Selanjutnya Navigasi ke soal berikutnya, atau pindah subtes (tergantung tipe waktu)
+
+Tombol       Keterangan
+  Tandai Soal    Menandai soal untuk direview nanti
+
+
+  Logika Waktu per Subtes Tipe Waktu  Deskripsi
+  Blocktime • Tidak bisa pindah subtes sebelum waktu habis
+• Bisa pindah antar soal pada subtes aktif
+• Pindah otomatis ke subtes selanjutnya saat waktu habis
+• Tidak bisa kembali ke subtes sebelumnya      |
+|  Normal | • Bisa pindah soal pada subtes aktif sebelum waktu habis (via tombol)
+• Tampilkan Modal Konfirmasi sebelum pindah
+• Tidak bisa kembali ke subtes sebelumnya setelah pindah |
+
+
+  Modal Konfirmasi – Saat Pindah Subtes (Tipe: Normal)
+  Ringkasan Subtes Saat Ini:
+  Dijawab   : 23 soal
+  Belum Dijawab : 7 soal
+  Ditandai Review: 3 soal
+
+
+  Apakah Anda yakin ingin melanjutkan ke subtes berikutnya? Setelah lanjut, Anda tidak bisa kembali ke subtes ini.
+
+[  Batal]  [  Lanjut Subtes]
+
+
+  Logika Submit Otomatis
+
+Kondisi Akhir             Tindakan yang Terjadi
+Blocktime – Soal terakhir subtes
+  Otomatis terkumpul saat waktu habis
+terakhir
+
+
+Normal – Soal terakhir subtes terakhir
+  Tombol: “Kumpulkan & Lihat Nilai” muncul di bagian bawah
+
+
+  Popup Auto Save – Jawaban Disimpan Otomatis Kondisi          Tampilan Popup
+Setiap interaksi jawaban  Popup kecil muncul di pojok kanan bawah: “Jawaban tersimpan otomatis”
+Timeout 2 detik, tidak mengganggu layar.     |
+
+
+  Tipe Soal yang Didukung Tipe Soal     Fitur
+  Pilihan Ganda Jawaban diacak per siswa, hanya satu jawaban benar
+  Essay     Input teks pendek (single-line atau multi-line)
+  Checkbox   Multi jawaban benar, urutan acak per siswa
+
+
+  Catatan UX/UI Desain
+•  Fokus hanya pada satu soal dalam satu subtes
+•  Zoom hanya memengaruhi kontainer soal, bukan seluruh layout
+•  Responsif untuk laptop & tablet
+•  Navigasi soal besar dan mudah disentuh
+•  Warna status navigasi soal konsisten & jelas
+•  Scroll hanya di bagian deskripsi soal
+
+•  Layar tidak bisa ditinggalkan (block keluar halaman) saat tryout berlangsung
+
+  Wireframe: History Tes – Role Guest (Akun Gratis)
+
+
+  STRUKTUR LAYOUT UTAMA
+┌─────────────────────────────────────────────────────────────┐
+│         HEADER                               │
+└─────────────────────────────────────────────────────────────┘
+┌──────────────┬──────────────────────────────────────────────┐
+│   SIDEBAR   │     KONTEN UTAMA                   │
+└──────────────┴──────────────────────────────────────────────┘
+
+
+  Konten Utama: History Tes – Role Guest
+  Riwayat Tryout Anda
+  Anda telah menyelesaikan 1 tryout.
+  Fitur lanjutan hanya untuk Premium.
+
+
+  Tryout Selesai:
+▫ Tryout: SNBT 2024 (C)
+-  Tanggal Tes: 10 Mei 2025
+-  Status: Selesai
+-  Skor:
+• Benar: 28
+• Salah: 12
+• Kosong: 10
+• Total Soal: 50
+-  Waktu Pengerjaan: 1 jam 42 menit
+
+-  Lihat Detail (Premium Only)
+
+
+  Ingin lihat pembahasan & laporan nilai? Upgrade ke Premium untuk akses penuh.
+  Tombol: “Upgrade ke Premium”
+
+  PENJELASAN KONTEN UTAMA
+  Tryout yang Ditampilkan
+Hanya 1 tryout yang pernah dikerjakan oleh guest user (uji coba gratis).
+Komponen Data dalam Kartu  Status Tampil
+  Nama Tryout          SNBT 2024 (C)
+  Tanggal Tes           10 Mei 2025
+  Jawaban Benar/Salah/Kosong Benar: 28, Salah: 12, Kosong: 10
+  Total Soal            50 Soal
+  Waktu Pengerjaan       1 jam 42 menit
+  Lihat Detail           Terkunci – Premium Only
+  Ajakan Upgrade        Tampil di bawah kartu tryout
+
+
+  INTERAKSI
+Aksi             Respons
+Klik “Lihat Detail”      Modal: “Fitur hanya tersedia untuk akun Premium.” Klik “Upgrade ke Premium” Redirect ke halaman pembelian paket premium
+
+  FOOTER
+
+Elemen Footer    Fungsi
+© 2025 Bimbel Cerdas Hak cipta
+Link: Upgrade     Menuju halaman paket Premium Link: Kontak CS     Bantuan pengguna
+
+  Wireframe: History Tes – Role Premium
+
+
+  STRUKTUR LAYOUT UTAMA
+┌─────────────────────────────────────────────────────────────┐
+│         HEADER                               │
+└─────────────────────────────────────────────────────────────┘
+┌──────────────┬──────────────────────────────────────────────┐
+│   SIDEBAR   │     KONTEN UTAMA                   │
+└──────────────┴──────────────────────────────────────────────┘
+
+
+  Konten Utama: History Tes – Role Premium
+  Riwayat Tryout Anda
+  Semua hasil tryout yang telah Anda ikuti ditampilkan di sini.
+
+
+  Daftar History Tes:
+▫  Nama Tryout: SNBT 2024 (C)
+-  Tanggal Tes: 10 Mei 2025
+-  Jawaban:
+• Benar: 28 | Salah: 12 | Kosong: 10
+
+• Total Soal: 50
+-  Waktu Pengerjaan: 1 jam 42 menit
+-  Tombol: “Lihat Detail”
+
+
+▫  Nama Tryout: UTBK TPS 2025
+-  Tanggal Tes: 18 Mei 2025
+-  Jawaban:
+• Benar: 31 | Salah: 9 | Kosong: 10
+• Total Soal: 50
+-  Waktu Pengerjaan: 1 jam 30 menit
+-  Tombol: “Lihat Detail”
+
+
+  (List bisa discroll, ditampilkan dalam bentuk grid atau kartu)
+
+
+  HEADER (TOPBAR)
+Elemen     Fungsi
+  Logo Bimbel Navigasi ke dashboard utama
+  Status    Label: "Akun Premium Aktif"
+  Profil User  Nama dan ID pengguna
+  Logout   Keluar dari akun
+
+
+  KONTEN UTAMA (KANAN)
+  Tampilan Daftar History Tes
+
+Ditampilkan dalam bentuk kartu per tryout (grid/list scrollable). Setiap kartu memuat:
+Elemen Kartu       Deskripsi
+  Nama Tryout     Contoh: SNBT 2024 (C)
+  Tanggal Tes      Tanggal ketika user menyelesaikan tes
+  Statistik Jawaban   Benar, Salah, Kosong, Total Soal
+  Durasi Pengerjaan  Contoh: 1 jam 42 menit
+  Tombol “Lihat Detail” Mengarah ke halaman Pembahasan Soal
+
+
+  NAVIGASI & INTERAKSI – ROLE PREMIUM
+Fitur          Status Akses Interaksi
+Daftar History Tes         Semua tes ditampilkan penuh dan interaktif
+
+Tombol “Lihat Detail”       Menuju halaman pembahasan lengkap per soal
+
+
+  FOOTER (BAWAH HALAMAN)
+Elemen Footer    Fungsi
+© 2025 Bimbel Cerdas Informasi hak cipta platform Link: Dashboard    Navigasi cepat ke dashboard Link: Logout      Keluar dari akun
+
+  Catatan Penting:
+•  Semua riwayat tryout ditampilkan tanpa batasan.
+•  Pembahasan dan laporan nilai tersedia penuh untuk setiap tes.
+
+  Wireframe Deskriptif – History Tes (Role: Admin)
+
+
+  STRUKTUR LAYOUT UTAMA
+┌─────────────────────────────────────────────────────────────┐
+│         HEADER                               │
+└─────────────────────────────────────────────────────────────┘
+┌──────────────┬──────────────────────────────────────────────┐
+│   SIDEBAR   │     KONTEN UTAMA                   │
+└──────────────┴──────────────────────────────────────────────┘
+
+
+  Konten Utama: History Tes – Role Admin
+  Monitoring Riwayat Tryout Siswa
+  Cari siswa berdasarkan nama / ID / kelas
+
+
+  Input Pencarian: [       ] [Cari  ]
+  Filter:
+-   Rentang Tanggal: [    ] – [    ]
+-  Kelas: [Dropdown Filter]
+
+
+  Hasil Pencarian:
+▫ Ahmad Ramadhan (PRM-23897)  [Lihat]
+▫ Siti Rahmawati (GST-81723)  [Lihat]
+
+
+  Setelah klik [Lihat], tampil:
+  Daftar Riwayat Tes Siswa:
+
+▫ Tryout: SNBT 2024 (C)
+-  12 Mei 2025
+-  Benar: 30 | Salah: 10 | Kosong: 10
+-  1 jam 40 menit
+-  Tombol: [Detail  ]
+
+
+▫ Tryout: TPS Dasar 2025
+-  7 Mei 2025
+-  Benar: 25 | Salah: 15 | Kosong: 10
+-  1 jam 35 menit
+-  Tombol: [Detail  ]
+
+
+
+
+  FITUR UTAMA – Halaman History Tes Admin Fitur            Deskripsi
+
+  Pencarian Siswa
+Input kolom pencarian berdasarkan: nama, ID pengguna, email, atau kelas
+  Hasil Pencarian    Menampilkan hasil berupa daftar siswa yang cocok
+
+
+  Lihat History Siswa
+Setelah klik tombol “Lihat” → tampilkan seluruh tes yang telah diikuti
+
+
+  Ringkasan Hasil Tes
+Tiap tryout menampilkan info: nama paket, tanggal, jumlah benar/salah/kosong, durasi
+  Lihat Detail Tes    Tombol untuk membuka halaman pembahasan seperti milik siswa
+
+
+  Filter Berdasarkan Kelas
+Dropdown filter siswa berdasarkan kelas atau kelompok bimbel
+
+Fitur            Deskripsi
+
+
+  Filter Berdasarkan Tanggal
+Tampilkan tes berdasarkan rentang waktu tertentu
+
+
+  Navigasi & Interaksi Role Admin Interaksi          Aksi & Fungsi Input Nama/Kode Siswa  Pencarian manual
+Klik “Lihat” di hasil siswa Tampilkan daftar tryout yang dikerjakan siswa
+Klik “Detail” di tiap tryout Tampilkan pembahasan per soal, lengkap seperti milik siswa
+
+
+  Catatan Tambahan (Opsional):
+•  Admin bisa melihat jawaban siswa secara lengkap bahkan jika siswa hanya akun Guest.
+•  Admin juga bisa menghapus riwayat tes jika dibutuhkan (fitur manajemen data).
+•  Tambahkan status langganan siswa (Guest, Premium, dsb) dalam daftar.
+
+
+  FOOTER
+Elemen Footer    Fungsi
+© 2025 Bimbel Cerdas Hak cipta
+Link: Dashboard    Navigasi cepat ke admin dashboard Link: Logout      Keluar dari akun Admin
+
+  Wireframe: Lihat Detail Tryout – Role Premium
+
+
+  STRUKTUR LAYOUT UTAMA
+
+
+┌─────────────────────────────────────────────────────────────┐
+│         HEADER          │
+└─────────────────────────────────────────────────────────────┘
+┌──────────────┬──────────────────────────────────────────────┐
+│ SIDEBAR  │     KONTEN UTAMA       │
+│ (Tetap Ada) │               │
+└──────────────┴──────────────────────────────────────────────┘
+
+
+  HEADER (TOPBAR)
+Elemen     Fungsi
+  Logo Bimbel Navigasi ke dashboard utama
+  Status    Label: "Akun Premium Aktif"
+  Info User  Nama, ID pengguna
+  Logout   Tombol keluar akun
+
+
+  KONTEN UTAMA (KANAN)
+  Navigasi Atas
+•   Subtes Selector (tab horizontal)
+o Menampilkan subtes yang tersedia dalam tryout.
+o Setiap klik berpindah ke kumpulan soal pada subtes tersebut.
+
+•   Navigasi Nomor Soal
+o Grid button nomor soal pada subtes.
+o Indikator warna:
+▪   Benar
+▪   Salah
+▪   Kosong
+▪   Ditandai saat ujian
+
+
+  Konten Soal
+Elemen            Deskripsi
+  Soal            Menampilkan soal lengkap beserta pilihan jawaban
+
+
+  Jawaban Peserta
+
+  Jawaban Benar (Highlight)
+Jawaban yang dipilih siswa – diberi warna: hijau (benar), merah (salah)
+
+Ditampilkan bila berbeda dari jawaban siswa
+  Pembahasan       Tombol “Tampilkan Pembahasan”:
+→ Menampilkan:
+
+-  Video (jika tersedia)
+
+-  Teks / gambar alternatif
+
+
+  Statistik Performa Soal
+•   Diagram Garis (Line Chart) – Distribusi Jawaban
+o X-axis: Nomor Soal
+o Y-axis: Jumlah siswa
+o Warna indikator:
+
+▪   Benar
+▪   Salah
+▪   Kosong
+o   Interaktif: Klik indikator warna untuk menyembunyikan / menampilkan di grafik.
+•   Diagram Pie – Proporsi Jawaban Soal Ini
+o Menunjukkan proporsi siswa yang menjawab:
+▪   Benar
+▪   Salah
+▪   Kosong
+o Tooltip interaktif saat hover
+Elemen Grafik   Fitur
+  Toggle Legend  Klik indikator merah/biru/abu → sembunyikan pada grafik
+  Tooltip      Hover mouse menampilkan info detail jumlah & persentase
+  Total Responden Ditampilkan di bawah: "Soal ini dikerjakan oleh 384 siswa"
+
+
+  Navigasi & Interaksi – Role Premium
+
+
+Komponen
+Status Akses
+Fitur
+
+
+Subtes & Nomor Soal
+       Navigasi bebas antar soal & subtes
+Pembahasan Soal         Bisa ditampilkan dalam bentuk video/teks Statistik Jawaban         Dapat dilihat interaktif + toggle indikator
+
+Diagram Interaktif 
+Garis & Pie Chart bisa diklik untuk fokus pada satu jenis
+jawaban
+
+
+  FOOTER
+Elemen         Fungsi
+© 2025 Bimbel Cerdas Informasi hak cipta
+Link: Dashboard    Navigasi kembali ke dashboard Link: Logout      Keluar dari akun
+
+  CATATAN TAMBAHAN:
+•  Fungsi Pembahasan dinamis sesuai jenis soal.
+•  Statistik membantu menganalisis kualitas soal secara kolektif.
+
+  Wireframe: Lihat Detail Tryout – Role Admin
+
+
+  STRUKTUR LAYOUT UTAMA
+
+
+┌─────────────────────────────────────────────────────────────┐
+│         HEADER          │
+└─────────────────────────────────────────────────────────────┘
+┌──────────────┬──────────────────────────────────────────────┐
+│ SIDEBAR  │     KONTEN UTAMA       │
+│ (Tetap Ada) │               │
+└──────────────┴──────────────────────────────────────────────┘
+
+
+  HEADER (TOPBAR)
+Elemen     Fungsi
+  Logo Bimbel Navigasi ke dashboard utama
+  Status    Label: "Akun Premium Aktif"
+  Info User  Nama, ID pengguna
+  Logout   Tombol keluar akun
+
+
+  KONTEN UTAMA (KANAN)
+  Navigasi Atas
+•   Subtes Selector (tab horizontal)
+o Menampilkan subtes yang tersedia dalam tryout.
+o Setiap klik berpindah ke kumpulan soal pada subtes tersebut.
+
+•   Navigasi Nomor Soal
+o Grid button nomor soal pada subtes.
+o Indikator warna:
+▪   Benar
+▪   Salah
+▪   Kosong
+▪   Ditandai saat ujian
+
+
+  Konten Soal
+Elemen            Deskripsi
+  Soal            Menampilkan soal lengkap beserta pilihan jawaban
+
+
+  Jawaban Peserta
+
+  Jawaban Benar (Highlight)
+Jawaban yang dipilih siswa – diberi warna: hijau (benar), merah (salah)
+
+Ditampilkan bila berbeda dari jawaban siswa
+  Pembahasan       Tombol “Tampilkan Pembahasan”:
+→ Menampilkan:
+
+-  Video (jika tersedia)
+
+-  Teks / gambar alternatif
+
+
+  Statistik Performa Soal
+•   Diagram Garis (Line Chart) – Distribusi Jawaban
+o X-axis: Nomor Soal
+o Y-axis: Jumlah siswa
+o Warna indikator:
+
+▪   Benar
+▪   Salah
+▪   Kosong
+o   Interaktif: Klik indikator warna untuk menyembunyikan / menampilkan di grafik.
+•   Diagram Pie – Proporsi Jawaban Soal Ini
+o Menunjukkan proporsi siswa yang menjawab:
+▪   Benar
+▪   Salah
+▪   Kosong
+o Tooltip interaktif saat hover
+Elemen Grafik   Fitur
+  Toggle Legend  Klik indikator merah/biru/abu → sembunyikan pada grafik
+  Tooltip      Hover mouse menampilkan info detail jumlah & persentase
+  Total Responden Ditampilkan di bawah: "Soal ini dikerjakan oleh 384 siswa"
+
+
+  Form Input Pembahasan
+Komponen           Fungsi
+  Link Video YouTube    Admin dapat memasukkan link pembahasan berupa video
+  Upload Video (Opsional) Bisa unggah file video (format: .mp4/.mov/.webm)
+
+
+  Teks Pembahasan (Textarea)
+  Upload Gambar (Opsional)
+Kolom input untuk menulis pembahasan tertulis
+
+
+Tambahan jika ingin menyisipkan ilustrasi/gambar soal
+
+Komponen           Fungsi
+
+
+  Tombol “Simpan Pembahasan”
+Menyimpan pembahasan soal
+
+
+  Tombol “Hapus Pembahasan”
+Menghapus pembahasan yang telah tersimpan sebelumnya (dengan konfirmasi)
+
+
+  Status Pembahasan Indikator        Fungsi
+  Sudah Terisi    Menunjukkan soal ini sudah punya pembahasan
+  Belum Diisi     Indikator soal belum ada pembahasan
+  Diperbarui Tanggal Tampilkan tanggal terakhir edit & nama admin editor terakhir
+
+
+
+
+  Navigasi & Interaksi – Role Premium
+
+
+Komponen
+Status Akses
+Fitur
+
+
+Subtes & Nomor Soal
+       Navigasi bebas antar soal & subtes
+Pembahasan Soal         Bisa ditampilkan dalam bentuk video/teks Statistik Jawaban         Dapat dilihat interaktif + toggle indikator
+
+Diagram Interaktif 
+Garis & Pie Chart bisa diklik untuk fokus pada satu jenis jawaban
+
+Komponen     Akses Fungsi
+Link Video         Validasi otomatis apakah URL YouTube valid Upload Video        Maks. ukuran file (misal: 100 MB) Pembahasan Teks      Bisa markdown ringan (bold, italic, numbering)
+Gambar Tambahan    Upload opsional, tampil di bawah teks pembahasan
+
+Simpan Pembahasan   Tombol aktif jika ada perubahan
+
+Hapus Pembahasan    Memunculkan modal konfirmasi sebelum penghapusan
+
+
+  FOOTER
+Elemen          Fungsi
+© 2025 Bimbel Cerdas  Informasi hak cipta
+Link: Kembali Dashboard Navigasi ke halaman utama admin Link: Logout       Keluar dari akun
+
+  CATATAN TAMBAHAN
+•  Pembahasan ditampilkan otomatis di halaman “Lihat Detail” pengguna Premium.
+•  Admin dapat mengedit pembahasan kapan saja.
+•  Validasi: minimal isi salah satu antara video atau teks pembahasan.
+•  Untuk soal tipe isian atau essay, bisa juga disediakan contoh jawaban ideal sebagai pembahasan.
+
+
+  Wireframe: Laporan Nilai – Semua Role (Guest, Premium, Admin)
+
+
+  STRUKTUR LAYOUT UTAMA
+  Format Umum (Semua Role)
+┌─────────────────────────────────────────────────────────────┐
+│         HEADER          │
+└─────────────────────────────────────────────────────────────┘
+┌──────────────┬──────────────────────────────────────────────┐
+│ SIDEBAR  │     KONTEN UTAMA       │
+│ (Tetap Ada) │               │
+└──────────────┴──────────────────────────────────────────────┘
+
+
+  HEADER (TOPBAR)
+Elemen     Fungsi
+  Logo Bimbel Navigasi ke dashboard utama
+  Status Akun Menampilkan status pengguna (Guest, Premium, Admin)
+  Info User  Nama + ID Pengguna (jika login)
+  Logout   Tombol keluar akun (jika login)
+
+
+  SIDEBAR (SAMA UNTUK SEMUA ROLE)
+Semua menu sidebar tetap ditampilkan untuk setiap role, tetapi akses dibatasi sesuai hak pengguna.
+
+
+  KONTEN UTAMA (KANAN)
+
+  ROLE: Guest (Gratis)
+  Laporan Nilai Tryout (Akses Terbatas)
+
+
+  Fitur Premium Diperlukan
+
+
+Untuk melihat laporan nilai lengkap termasuk skor, peringkat, dan grafik performa, silakan upgrade ke akun Premium.
+
+
+  Coba Gratis:
+  SNBT 2024 – Paket Demo
+  4 Mei 2025 |  60 Menit
+  Skor Contoh: 620,00
+  [  Lihat Contoh Laporan] → Akses terbatas
+
+
+  ROLE: Premium
+  Laporan Nilai Tryout Kamu
+
+
+  Filter: [Dropdown Nama Tryout] [  Terapkan]
+
+
+  Daftar Laporan Nilai Tryout:
+┌──────────────────────────────────────────────┐
+│   Nama Paket: SNBT 2024 Paket A    │
+│   Tanggal Tes: 4 Mei 2025      │
+│   Skor Akhir: 721,25        │
+│   Subtes: 4 |   Soal: 90       │
+
+│   Durasi: 88 Menit        │
+│   Peringkat: 23 dari 284 peserta    │
+│  [  Laporan Nilai] → menuju detail subtes │
+└──────────────────────────────────────────────┘
+
+
+(Fitur berlaku untuk banyak tryout)
+  Navigasi & Interaksi – Premium
+Komponen      Akses Fungsi & Interaksi
+Filter Tryout        Menyaring berdasarkan nama tryout Kartu Laporan Nilai     Menampilkan hasil dari tryout tertentu
+Tombol Laporan Nilai   Mengarah ke halaman detail nilai tiap subtes
+
+
+  ROLE: Admin
+  Rekap Laporan Nilai – Admin Panel
+
+
+  Nama Tryout: UTBK Saintek 2025
+  Tanggal Tes: 17 Mei 2025
+  Total Peserta: 210 siswa
+
+
+  Cari Peserta: [Input Nama / ID]
+  Filter: [Dropdown Kelas] [Status Tes] [Rentang Nilai]
+  Aksi Massal:
+• [  Cetak Terpilih]
+• [  Unduh PDF Massal]
+
+  Tabel Laporan Peserta:
+┌─────────────────────────────────────────────────────────────┐
+│   Nama  │ ID   │ Kelas │ Skor │ Rank │ Status │ Aksi │
+│      │      │    │   │    │    │   │
+│   Budi S. │ PRM-102938 │ A  │ 732 │ 45/210│ Selesai│ [  ] │
+│   Sinta M.│ PRM-104382 │ B  │ 810 │ 12/210│ Selesai│ [  ] │
+└─────────────────────────────────────────────────────────────┘
+  Fitur Kontrol – Admin
+Fitur          Fungsi
+  Cari Peserta    Pencarian berdasarkan nama atau ID peserta
+  Filter Data     Berdasarkan kelas, status pengerjaan, dan rentang nilai
+  Cetak Terpilih   Mencetak semua laporan peserta tercentang
+  Unduh PDF Massal Unduh semua laporan sebagai file PDF
+
+
+  FOOTER
+Elemen         Fungsi
+© 2025 Bimbel Cerdas Informasi hak cipta
+Link: Dashboard    Navigasi cepat ke dashboard Link: Logout      Keluar akun (jika login)
+
+  CATATAN PENTING
+•  Guest hanya bisa melihat 1 contoh laporan nilai tryout sebagai preview.
+•  Premium mendapat akses penuh ke daftar laporan dan detail tiap subtes.
+
+•  Admin dapat melihat dan mengelola laporan dari semua peserta tryout yang dipilih.
+
+
+  Wireframe Gabungan Halaman Laporan Nilai (Detail) Struktur Layout Utama
+┌─────────────────────────────────────────────────────────────┐
+│         HEADER          │
+└─────────────────────────────────────────────────────────────┘
+┌──────────────┬──────────────────────────────────────────────┐
+│ SIDEBAR  │     KONTEN UTAMA       │
+│ (Tetap Ada) │               │
+└──────────────┴──────────────────────────────────────────────┘
+
+
+  ROLE: GUEST
+  Konten Utama:
+•   Akses terbatas – Guest hanya bisa melihat halaman placeholder berikut:
+  Laporan Nilai Tryout
+
+
+  Anda perlu menjadi pengguna **Premium** untuk melihat detail laporan nilai dan grafik performa.
+
+
+  [Upgrade ke Premium Sekarang]
+  Sidebar:
+•  Semua menu tetap tampil.
+•  Hanya akses terbatas ke fitur non-premium.
+•  Menu Laporan Nilai akan tetap muncul, tetapi saat diakses akan menunjukkan pesan di atas.
+
+
+  ROLE: PREMIUM
+  Konten Utama – Detail Laporan Nilai (Setelah Klik Kartu Tryout):
+  Laporan Nilai Tryout: SNBT 2024 Paket A
+  Tanggal Tes: 4 Mei 2025
+  Waktu Pengerjaan: 88 menit
+  Peringkat Akhir: 23 dari 284 peserta
+  Tabel Nilai per Subtes
+Subtes         Skor Peringkat Status
+Penalaran Umum   180 24 
+Pengetahuan & PBM  160 30 
+Literasi Bahasa Indo  185 15 
+Literasi Bahasa Inggris 150 40      (di bawah median) Penalaran Matematika 180 18 
+  Grafik Performa:
+1. Radar Chart (Laba-laba) – Skor per subtes
+2. Bar Chart – Perbandingan user vs rata-rata nasional
+3. Distribusi Nilai – Posisi user dalam kurva distribusi peserta
+  Interaktivitas:
+•  Tooltip saat hover grafik
+•  Toggle show/hide garis/indikator
+  Tombol Ekspor:
+•   Cetak PDF (tanpa grafik)
+•   Kembali ke daftar laporan
+
+
+  ROLE: ADMIN
+  Konten Utama – Laporan Nilai Siswa:
+  Laporan Nilai – Budi Santosa
+  Tryout: UTBK Saintek 2025
+  Tanggal Tes: 17 Mei 2025
+  Waktu Pengerjaan: 123 menit
+  Peringkat: 45 dari 210 peserta
+  Tabel Detail Subtes:
+Subtes       Soal Benar Salah Kosong Skor Peringkat
+Penalaran Umum 20  14   4   2    140 38 / 210
+Bacaan & PBM   15  11   3   1    110 40 / 210
+Matematika Dasar 25  19   5   1    190 29 / 210
+Fisika        20  13   5   2    130 52 / 210
+Biologi       20  14   4   2    140 41 / 210
+Kimia        15  10   5   0    120 55 / 210
+  Grafik Performa:
+•  Radar Chart
+•  Bar Chart (User vs Nasional)
+  Interaktivitas:
+•  Toggle show/hide
+•  Tooltip saat hover grafik
+  Admin Tools:
+•   Tambahkan Catatan (Internal, tidak muncul di cetakan)
+
+•   Cetak Laporan Ini
+•   Unduh PDF
+
+
+  FOOTER (Untuk Semua Role)
+© 2025 Bimbel Cerdas | [Role Tertentu] | Logout
+
+
+  Catatan Khusus
+•  Tombol interaktif dan grafik hanya muncul untuk role Premium dan Admin
+•  Role Guest melihat tampilan placeholder dengan CTA untuk upgrade
+•  Struktur sidebar tetap sama, hak akses berbeda
+•  Admin bisa menelusuri siswa tertentu melalui dashboard atau monitoring nilai
+
+
+  WIRE-FRAME HALAMAN RAPOR – UNTUK SEMUA ROLE
+  STRUKTUR LAYOUT UMUM
+┌───────────────────────────────────────────────────────────────┐
+│         HEADER          │
+└───────────────────────────────────────────────────────────────┘
+┌──────────────┬───────────────────────────────────────────────┐
+│ SIDEBAR  │     KONTEN UTAMA       │
+│ (Semua menu │               │
+│ muncul)  │               │
+└──────────────┴───────────────────────────────────────────────┘
+
+
+  ROLE : Guest
+  Akses: Terbatas (Hanya Contoh)
+•  Tujuan: memperlihatkan fitur rapor, tetapi data hanya mock/dummy.
+  Konten Utama:
+  Tabel Dummy Nilai Tryout:
+No Nama Paket Tanggal Nilai Total Rataan Subtes Peringkat
+1  [Terkunci]  -     -      -         -
+2  [Terkunci]  -     -      -         -
+— Contoh Nilai (Contoh) 720    80.0      5 dari 140
+  Hanya ditampilkan 1 data tryout, lainnya dikunci.
+  Radar Chart Dummy:
+•  Gambar placeholder grafik radar (gambar statis atau SVG).
+•  Tooltip bertuliskan: “Aktifkan Premium untuk melihat grafik real-time.”
+
+  Tombol Ekspor PDF:
+•   Tidak aktif, menampilkan tooltip: “Fitur khusus pengguna Premium”.
+
+
+  ROLE : Premium
+  KONTEN UTAMA
+  1. Tabel Nilai Per Paket Tryout
+Menampilkan ringkasan nilai akhir tiap tryout yang telah dikerjakan oleh user. Memberikan informasi progres umum dan posisi peringkat.
+Contoh Tabel:
+No Nama Paket    Tanggal   Nilai Total Rataan Subtes Peringkat
+1  TO COMATH #101 10/11/2024 720    80       5 dari 140
+2  TO Saintek 02   22/01/2025 690    76        8 dari 130
+3  TO UTBK Premium 05/03/2025 745    82       2 dari 112
+— Total Rataan    —      705    79.3       —
+  Penjelasan:
+•  Nilai Total = nilai akhir skala 800.
+•  Rataan Subtes = rerata dari nilai tiap subtes.
+•  Peringkat = posisi siswa terhadap peserta lain di paket tersebut.
+
+
+  2. Tabel Nilai Per Subtes (Gabungan dari Semua Paket)
+Menyajikan detail nilai per subtes across tryout, sehingga bisa dilihat konsistensi dan performa dalam bidang tertentu.
+Contoh Tabel:
+Subtes TO 101 TO 02 TO 03 TO 04 Rataan
+PU-I  78   72   80   82   78.0
+
+Subtes TO 101 TO 02 TO 03 TO 04 Rataan
+PU-D  74   70   78   79   75.3
+PPU  80   76   79   85   80.0
+LBInd  77   73   80   81   77.8
+LBIng  69   74   72   75   72.5
+Kimia  85   79   88   90   85.5
+Fisika  65   70   68   72   68.8
+Biologi 82   78   80   85   81.3
+  Penjelasan:
+•  Menilai kekuatan akademik dari berbagai aspek secara longitudinal.
+•  Digunakan sebagai dasar untuk analisis visual radar chart dan rekomendasi jurusan.
+
+
+  3. Radar Chart – Nilai Rata-rata Per Subtes
+Grafik berbentuk bintang yang menggambarkan kekuatan dan kelemahan siswa dalam berbagai subtes.
+  Fitur:
+•  Label sumbu: PU-I, PU-D, PPU, LBInd, LBIng, Kimia, Fisika, Biologi.
+•  Visual: area poligon berwarna semi-transparan.
+•  Fungsi: mengenali kekuatan akademik dan bidang dominan.
+  Penjelasan:
+•  Sumbu mendatar (0–100).
+•  Area besar = performa bagus, area cekung = kelemahan.
+•  Bisa digunakan siswa untuk refleksi & persiapan intensif.
+
+
+  4. Line Chart – Performa Subtes Per Paket Tryout
+
+Menampilkan fluktuasi nilai tiap subtes antar paket tryout yang berbeda.
+  Fitur:
+•  Sumbu X: Nama paket tryout.
+•  Sumbu Y: Skala nilai (0–100).
+•  Legenda Interaktif: Klik untuk tampil/sembunyikan subtes tertentu.
+•  Garis Berwarna: Tiap subtes punya warna unik.
+  Penjelasan:
+•  Membantu mengidentifikasi tren peningkatan/penurunan.
+•  Ideal untuk tracking efektivitas belajar dari waktu ke waktu.
+
+
+  5. Tabel Waktu Pengerjaan Tryout
+Menampilkan log waktu pengerjaan untuk setiap tryout oleh user.
+Contoh Tabel:
+Kode Tryout    Waktu Mulai    Waktu Selesai   Durasi
+TO COMATH #101 08:03, 10/11/2024 08:43, 10/11/2024 0 jam 40 menit
+TO Saintek 02   17:43, 19/01/2025 18:40, 19/01/2025 0 jam 57 menit
+TO UTBK Premium 13:00, 05/03/2025 15:20, 05/03/2025 2 jam 20 menit
+  Penjelasan:
+•  Menilai efisiensi waktu pengerjaan.
+•  Bisa digunakan untuk membandingkan waktu vs nilai.
+
+
+  Tombol Ekspor PDF
+Menghasilkan file PDF dari seluruh isi halaman raport.
+  Tombol: [🡇 Ekspor PDF]
+  Fungsi:
+
+•  Mengunduh rapor siswa dalam bentuk PDF.
+•  Isi: semua tabel + radar chart + line chart.
+•  PDF memiliki desain responsif & rapi.
+
+
+  ROLE : Admin
+  Akses: Monitoring Semua Siswa
+•  Tujuan: melihat rapor siswa secara individual dan menganalisis performa mereka.
+  Konten Utama:
+  Filter Pencarian Siswa:
+  Cari Nama/ID Siswa   Filter Kelas   Filter Tryout
+  Saat Siswa Dipilih:
+•  Menampilkan halaman Rapor milik siswa yang dipilih (versi Premium).
+•  Diberi label header: "Rapor Siswa: Budi Hartono (PRM023)"
+  Ekspor PDF:
+•   Bisa ekspor rapor PDF untuk siswa yang sedang dilihat.
+  Tidak Ada Edit Data:
+•  Admin hanya bisa melihat dan mengekspor, tidak bisa mengubah nilai.
+
+Berikut adalah gabungan wireframe halaman "Rekomendasi Jurusan & PTN" untuk semua role pengguna (Guest, Premium, dan Admin) dengan struktur layout terpadu:
+┌─────────────────────────────────────────────────────────────┐
+│         HEADER          │
+└─────────────────────────────────────────────────────────────┘
+┌──────────────┬──────────────────────────────────────────────┐
+│ SIDEBAR  │     KONTEN UTAMA       │
+│ (Tetap Ada) │               │
+└──────────────┴──────────────────────────────────────────────┘
+
+
+  Wireframe Halaman: Rekomendasi Jurusan & PTN – Semua Role
+  A. HEADER
+•  Logo Bimbel Cerdas
+•  Nama User/Admin
+•  ID Pengguna
+•  Status Akun: Guest / Premium / Admin
+•  Tombol Logout (jika login)
+
+
+  C. KONTEN UTAMA (Kanan)
+  1. Guest (Akun Gratis)
+Judul:  Rekomendasi Jurusan & PTN (Preview)
+Konten:
+•  Banner ajakan: “  Dapatkan rekomendasi jurusan terbaikmu!”
+•   Notifikasi: “Fitur ini hanya tersedia untuk Premium.”
+•   Tampilkan 3 contoh rekomendasi statis:
+o Teknik Informatika – ITS (PG: 720)
+
+o Hukum – Universitas Indonesia
+o Pendidikan Dokter – UGM
+•   Keterangan: “Data kamu belum cukup untuk analisis.”
+•   CTA: Tombol Upgrade ke Premium Sekarang
+•   Overlay badge: “Premium Only”
+
+
+  2. Premium (Berbayar)
+Judul:  Rekomendasi Jurusan & PTN untuk Kamu
+Konten:
+•  Banner: “  Rekomendasi berdasarkan hasil tryout dan minat belajarmu tersedia!”
+•   3 Rekomendasi Personal:
+o 1⃣ Teknik Informatika – ITS
+  Alasan: Nilai Matematika & Logika Tinggi
+  Minat: Teknologi, Pemrograman
+o 2⃣ Hukum – UGM
+  Alasan: Nilai Literasi & Analisis Tinggi
+  Minat: Sosial, Politik
+o 3⃣ Pendidikan Dokter – UI
+  Alasan: Nilai Biologi Sangat Tinggi
+  Minat: Medis, Kesehatan
+•   Catatan:
+o Rekomendasi bersifat tetap
+o Tidak ada interaksi simpan/filter
+o Detail kampus bisa dilihat via menu Info PTN
+
+
+  3. Admin
+
+Judul:  Panel Rekomendasi Jurusan & PTN (Admin)
+Konten:
+•   Kolom pencarian: Nama / ID / Email Siswa
+•   Daftar hasil rekomendasi siswa (bisa berupa grid atau tabel):
+•  Nama: Aisyah Ramadhani
+•  ID: S-100282
+•  Jurusan: Teknik Informatika
+•  PTN: Universitas Gadjah Mada
+•   Tombol: [Detail Perhitungan]
+•   Popup Detail (ketika klik “Detail Perhitungan”):
+o   Info siswa: Nama, ID, status akun
+o   Nilai per subtes: Matematika, Logika, Bahasa, dll.
+o   Minat belajar: Teknologi (tinggi), Kesehatan (rendah)
+o   Algoritma dasar: Penjelasan logika sistem
+o   Catatan tambahan (opsional untuk admin)
+o   Tanggal evaluasi
+o   Tombol: Cetak laporan
+
+
+  D. FOOTER
+Tetap tampil sesuai role:
+•  © 2025 Bimbel Cerdas
+•  Link: Upgrade ke Premium (Guest)
+•  Link: Info PTN (Premium)
+•  Link: Dashboard & Logout (semua)
+
+Berikut adalah gabungan wireframe halaman "Detail Rekomendasi Jurusan & PTN" untuk role Admin, yang muncul setelah admin mengklik tombol “Detail Perhitungan” pada salah satu
+siswa, beserta versi cetak.
+┌─────────────────────────────────────────────────────────────┐
+│         HEADER          │
+└─────────────────────────────────────────────────────────────┘
+┌──────────────┬──────────────────────────────────────────────┐
+│ SIDEBAR  │    KONTEN DETAIL (ADMIN)    │
+│ (Tetap Ada) │               │
+└──────────────┴──────────────────────────────────────────────┘
+
+
+  Wireframe Halaman: Detail Rekomendasi Jurusan & PTN – Role Admin
+  A. HEADER (Topbar Admin Panel)
+•  Logo Bimbel Cerdas
+•  Nama Admin
+•  ID Pengguna
+•  Status Akun: Admin
+•  Tombol Logout
+
+
+  C. KONTEN UTAMA – DETAIL REKOMENDASI (Kanan)
+Judul:  Detail Rekomendasi Jurusan & PTN
+  Nama Siswa: Aisyah Ramadhani
+  ID: S-100282
+  Tanggal Evaluasi: 21 Mei 2025
+  Jurusan Rekomendasi: Teknik Informatika
+  PTN Rekomendasi: Universitas Gadjah Mada
+
+
+  Rincian Perhitungan: Komponen     Isi
+
+  Nilai Akademik (Subtes)
+  Peringkat & Persentil
+  Minat & Bakat
+
+Matematika: 82, Bahasa Indonesia: 75, Penalaran Logis: 85, Literasi: 72
+
+
+Peringkat ke-5 dari 125 peserta, Persentil: 96
+
+
+Teknologi & Komputasi: Tinggi, Desain Visual: Sedang, Kesehatan: Rendah
+
+
+  Algoritma Sistem
+
+  Catatan Admin (Opsional)
+Sistem mencocokkan hasil tryout dengan profil minat siswa, lalu memilih jurusan yang sesuai dengan mempertimbangkan passing grade dan
+persaingan nasional.
+
+Input area bebas untuk catatan tambahan manual oleh admin.
+
+
+  Tombol Cetak PDF
+Tombol untuk mencetak seluruh halaman ini dalam versi rapi (lihat versi cetak di bawah).
+
+
+  Visualisasi Grafik:
+•  Radar Chart (nilai per subtes)
+•  Bar Chart (intensitas minat per bidang)
+•  Interaktif (klik untuk sembunyikan/tampilkan kategori)
+
+
+  D. FOOTER
+•  © 2025 Bimbel Cerdas
+•  Link kembali ke daftar rekomendasi
+•  Logout
+
+
+  Wireframe Versi CETAK PDF – Admin Panel
+Format siap cetak setelah klik tombol “Cetak” pada tampilan admin:
+────────────────────────────────────────────────────────────── BIMBEL CERDAS – LAPORAN REKOMENDASI JURUSAN & PTN
+────────────────────────────────────────────────────────────── Nama Siswa  : Aisyah Ramadhani
+ID Siswa   : S-100282
+Tanggal Evaluasi : 21 Mei 2025
+
+
+  Jurusan Rekomendasi : Teknik Informatika
+  PTN Rekomendasi  : Universitas Gadjah Mada
+
+
+  NILAI AKADEMIK – PER SUBTES
+────────────────────────────── Subtes    | Skor (%)
+────────────────────|───────── Penalaran Logis  | 85
+Matematika   | 82
+Literasi    | 72 Bahasa Indonesia  | 75
+
+  PERINGKAT
+──────────────────────────────── Peringkat: 5 dari 125 peserta
+
+  MINAT & BAKAT SISWA (HASIL TES)
+────────────────────────────────── Bidang Minat    | Tingkat Ketertarikan
+──────────────────────────|───────────────────── Teknologi & Komputasi  | Tinggi
+Desain Visual    | Sedang
+Kesehatan & Biologi  | Rendah
+
+
+  DASAR PERHITUNGAN SISTEM
+────────────────────────────
+Rekomendasi dihasilkan berdasarkan kombinasi nilai tryout dan hasil minat bakat. Sistem memilih jurusan dengan skor tinggi dan minat kuat,
+mempertimbangkan passing grade dan tingkat persaingan nasional.
+
+
+  CATATAN TAMBAHAN (ADMIN)
+────────────────────────────
+..............................................................................
+..............................................................................
+..............................................................................
+
+
+──────────────────────────────────────────────────────────────
+© 2025 Bimbel Cerdas | Halaman ini dicetak dari sistem BimbelCerdas.id
+──────────────────────────────────────────────────────────────
+
+Berikut adalah versi gabungan dari wireframe halaman Video untuk 3 role sekaligus: Guest, Premium, dan Admin, disusun dalam satu struktur layout utama seperti yang Anda minta.
+
+
+  Wireframe Halaman Video – Role: Guest, Premium, Admin (Gabungan)
+  STRUKTUR LAYOUT UTAMA
+┌─────────────────────────────────────────────────────────────┐
+│          HEADER (Topbar)      │
+└─────────────────────────────────────────────────────────────┘
+┌──────────────┬──────────────────────────────────────────────┐
+│   SIDEBAR │      KONTEN UTAMA (VIDEO)    │
+│ (Tetap Ada) │               │
+│     │   Judul Halaman: Video / Manajemen Video  │
+│     │               │
+│ ▸ Dashboard │   Filter Mapel: [Dropdown Mapel]    │
+│ ▸ Tryout  │   Cari Video: [Search Field]     │
+│ ▸ History Tes│               │
+│ ▸ ...   │               │
+│ ▸ Video   │   Grid Video (berbeda per role):    │
+│    │ ┌────────────┬────────────┬──────────────┐ │
+│     │ │   Thumbnail │   Thumbnail │   Thumbnail │ │
+│     │ │   Judul  │   Judul  │   Judul  │ │
+│     │ │   Mapel  │   Mapel  │   Mapel  │ │
+│     │ │   Status  │   Status  │   Status  │ │
+│    │ └────────────┴────────────┴──────────────┘ │
+└──────────────┴──────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────┐
+│   FOOTER                 │
+│ © 2025 Bimbel Cerdas | Role Info | Navigasi Cepat   │
+└─────────────────────────────────────────────────────────────┘
+
+
+  HEADER (Topbar)
+Elemen      Fungsi
+  Logo Bimbel Navigasi ke halaman utama/dashboard sesuai role
+  Status Role  Guest: “Akun Guest”Premium: “Akun Premium”Admin: “Admin Mode”
+  Tombol Akses Guest: Login / DaftarPremium/Admin: Logout
+
+
+  SIDEBAR (Tetap Sama)
+Semua menu tetap ditampilkan, tapi akses ke kontennya tergantung role. Contoh:
+•  Guest hanya bisa klik beberapa menu terbuka.
+•  Premium bisa akses semua fitur belajar.
+•  Admin bisa akses seluruh fitur + manajemen konten.
+
+
+  KONTEN UTAMA – Perbedaan Berdasarkan Role
+1. Guest
+•  Grid Video:
+o Thumbnail video diblur sebagian.
+o Tidak ada label "Sudah Ditonton".
+o Status di bawah:  Akses Premium.
+•  Interaksi:
+
+o Klik video → popup:
+  “Video ini hanya tersedia untuk pengguna Premium. Silakan login atau upgrade akun Anda.”
+2. Premium
+•  Grid Video:
+o Thumbnail full terlihat.
+o Status:  Sudah Ditonton (jika sudah diputar sebelumnya).
+•  Interaksi:
+o Klik video → langsung memutar video.
+o Riwayat tonton disimpan (misal untuk rekomendasi atau pelacakan belajar).
+3. Admin
+•  Tombol Tambahan:
+o   [ + Tambah Video ] di pojok kanan atas.
+•  Grid Video:
+o Sama seperti Premium tapi dengan kontrol:
+▪   Edit
+▪   Hapus
+•  Interaksi Admin:
+o Klik Edit → buka form isian (pre-filled).
+o Klik Hapus → popup konfirmasi.
+•  Modal Tambah Video:
+o   Form terdiri dari:
+▪  Judul
+▪  Mapel/Subtopik
+▪  Deskripsi opsional
+▪  Jenis Video (  Link /   Upload Internal)
+
+▪  URL/File Upload
+▪  Thumbnail opsional
+▪  Tombol  Simpan /  Batal
+
+
+  FOOTER
+Elemen         Fungsi
+© 2025 Bimbel Cerdas Info hak cipta umum
+Navigasi Cepat     Link sesuai role: Login (Guest), Dashboard, Logout (Premium/Admin)
+
+
+  Wireframe Latihan Soal – Semua Role (Guest, Premium, Admin)
+  STRUKTUR LAYOUT UTAMA
+┌─────────────────────────────────────────────────────────────┐
+│          HEADER         │
+└─────────────────────────────────────────────────────────────┘
+┌──────────────┬──────────────────────────────────────────────┐
+│   SIDEBAR │       KONTEN UTAMA     │
+└──────────────┴──────────────────────────────────────────────┘
+
+
+  Tampilan KONTEN UTAMA berdasarkan Role
+
+
+
+
+  SIAP LANJUT? PADA DASARNYA SAMA SEPERTI MENU TRYOUT IKUTIN MENU TRYOUT SAJA
+
+Berikut adalah penyusunan ulang wireframe halaman Info PTN – Role Premium, Admin, dan Detail PTN & Jurusan, mengikuti struktur layout utama yang telah Anda tentukan (tanpa ditulis dalam format kotak/layout ASCII):
+
+
+  Halaman Info PTN – Role: Premium
+  Header:
+•  Menampilkan logo, navigasi singkat, dan tombol logout.
+  Sidebar:
+•  Menu yang ditampilkan:
+o Dashboard 
+o Tryout 
+o History Tes 
+o Laporan Nilai 
+o Grafik Nilai 
+o Rekomendasi PTN 
+o Catatan 
+o Video 
+o Latihan Soal 
+o Pembahasan 
+o Info PTN  Aktif
+o Berita & Kegiatan 
+  Konten Utama:
+Judul:
+  Info Perguruan Tinggi Negeri
+Fitur Pencarian & Filter:
+
+•  Input teks: mencari nama PTN atau jurusan.
+•  Dropdown filter:
+o Provinsi
+o Jenis PTN (PTN-BH, PTN-BLU, PTN-Satker)
+o Rumpun ilmu (IPA, IPS, Campuran)
+o Jenjang pendidikan (S1, D3, D4)
+Daftar PTN:
+•  Ditampilkan dalam format list atau grid (switchable).
+•  Setiap entri PTN menampilkan:
+o   Nama PTN
+o   Lokasi (Provinsi)
+o   Jenis PTN
+o   Jumlah jurusan tersedia
+o   Tombol “Lihat Detail”
+  Footer:
+•  © 2025 Bimbel Cerdas | Premium Member | Logout
+  Catatan UI:
+•  Tidak ada fitur "favorit" di sini.
+•  Fitur simpan PTN hanya tersedia melalui halaman "Rekomendasi PTN".
+
+
+  Halaman Info PTN – Role: Admin
+  Header:
+•  Logo, nama panel Admin, dan tombol Logout.
+  Sidebar:
+•  Semua menu yang sama seperti Premium + akses penuh ke pengelolaan konten.
+
+  Konten Utama:
+Judul:
+  Manajemen Info Perguruan Tinggi Negeri
+Fitur Pencarian & Filter:
+•  Sama seperti role Premium.
+Daftar PTN:
+•  Format list/grid.
+•  Setiap entri berisi:
+o   Nama PTN
+o   Lokasi
+o   Jenis PTN
+o   Jumlah jurusan
+o Aksi Admin:
+▪   Edit PTN
+▪   Hapus PTN (dengan konfirmasi)
+▪   Tambah Jurusan
+Tombol Aksi Global:
+•   Tambah PTN Baru
+o Form mencakup:
+▪  Nama PTN
+▪  Lokasi
+▪  Jenis PTN
+▪  Jenjang tersedia
+▪  Daftar jurusan (manual / unggah CSV)
+  Footer:
+
+•  © 2025 Bimbel Cerdas | Admin Panel | Logout
+  Catatan:
+•  Semua perubahan berdampak langsung ke tampilan Guest & Premium.
+•  Admin tidak memiliki fitur rekomendasi personal di sini.
+
+
+  Halaman Detail PTN & Jurusan
+(Berlaku untuk: Guest, Premium, Admin)
+  Header:
+•  Logo, navigasi cepat, Logout.
+  Sidebar:
+•  Semua menu tetap ditampilkan. Menu aktif: Info PTN.
+  Konten Utama:
+Informasi Umum PTN:
+•   Nama PTN: (contoh: Universitas Gadjah Mada)
+•   Lokasi: (Sleman, Yogyakarta)
+•   Jenis PTN: (PTN-BH)
+•   Link Website (jika tersedia)
+Daftar Jurusan (List/Grid):
+•  Tiap jurusan menampilkan:
+o   Nama Jurusan
+o   Rumpun Ilmu
+o   Passing Grade (%)
+o   Daya Tampung
+o   Jumlah Peminat (tahun terakhir)
+o   Akreditasi
+
+o 🕮 Deskripsi Singkat
+Akses Fitur Berdasarkan Role:
+Role   Akses
+Guest  Melihat informasi saja
+Premium Sama seperti Guest + fitur rekomendasi jurusan berdasar nilai Admin  - Edit/Hapus jurusan
+- Tambah jurusan
+- Tombol "Kelola Jurusan" di atas daftar jurusan       |
+  Footer:
+•  © 2025 Bimbel Cerdas | Info PTN | Logout
+
+
+Berikut adalah penyusunan ulang wireframe deskriptif untuk dua form Admin tanpa struktur layout kotak atau ASCII:
+
+
+  Wireframe – Form Tambah/Edit Jurusan (Role: Admin Only)
+  Judul Halaman:
+Form Tambah / Edit Jurusan PTN
+  Nama PTN:
+•  Dropdown pilihan PTN yang sudah terdaftar di sistem.
+•  Wajib dipilih sebelum mengisi jurusan.
+  Form Input Jurusan:
+1.   Nama Jurusan
+o Text Field
+o Wajib diisi. Nama lengkap jurusan sesuai Dikti.
+2.   Rumpun Ilmu
+
+o Dropdown
+o Pilihan: Saintek, Soshum.
+3.   Passing Grade (%)
+o Numeric Input (desimal)
+o Contoh: 42.5
+4.   Daya Tampung
+o Numeric Input (bilangan bulat)
+o Jumlah kursi yang tersedia tahun terakhir.
+5.   Jumlah Peminat Tahun Lalu
+o Numeric Input
+o Diambil dari data SNBT tahun terakhir (jika tersedia).
+6.   Akreditasi
+o Dropdown
+o Pilihan: A, B, C, Baik, Baik Sekali, Unggul.
+7. 🕮 Deskripsi (opsional)
+o Textarea
+o Ringkasan informasi jurusan, keunggulan, dan prospek lulusan.
+  Tombol Aksi:
+•  [Simpan]: Menyimpan data ke database jurusan PTN.
+•  [Batal / Kembali]: Kembali ke halaman daftar jurusan tanpa menyimpan.
+  Catatan Khusus:
+•  Jika mengakses sebagai “Edit Jurusan”, maka semua field otomatis terisi sesuai data jurusan tersebut.
+•  Validasi: Semua field wajib diisi kecuali deskripsi.
+•  Setelah klik Simpan, sistem akan redirect kembali ke halaman detail PTN dengan pesan notifikasi berhasil.
+
+
+  Wireframe – Form Tambah PTN Baru (Role: Admin Only)
+  Judul Halaman:
+Form Tambah Perguruan Tinggi Negeri
+  Form Input PTN:
+1.   Nama PTN
+o Text Field
+o Wajib diisi. Contoh: Universitas Negeri X
+2.   Website Resmi
+o Text Field (URL)
+o Contoh: https://universitasx.ac.id
+3.   Lokasi / Kota
+o Text Field
+o Nama kota lokasi kampus pusat.
+4.   Akreditasi Institusi
+o Dropdown
+o Pilihan: A, B, C, Baik, Baik Sekali, Unggul.
+5.   Logo PTN
+o File Upload
+o Format: JPG/PNG. Ukuran maksimal 1 MB.
+o Opsional.
+6. 🕮 Deskripsi Singkat (opsional)
+o Textarea
+o Ringkasan mengenai profil PTN, visi, atau sejarah singkat.
+  Tombol Aksi:
+
+•  [Simpan]: Menyimpan data ke database dan menampilkan notifikasi sukses.
+•  [Batal / Kembali]: Membatalkan dan kembali ke halaman daftar PTN.
+  Catatan Tambahan:
+•  Setelah PTN berhasil ditambahkan, admin dapat:
+o Mengakses halaman detail PTN baru.
+o Menggunakan tombol “  Tambah Jurusan” untuk mulai memasukkan data jurusan.
+•  Validasi:
+o Semua field wajib diisi kecuali Logo dan Deskripsi.
+
+
+  Wireframe – Halaman Berita & Kegiatan (Semua Role: Guest, Premium, Admin)
+  STRUKTUR UMUM
+┌──────────────────────────────────────────────────────────────┐
+│          HEADER        │
+├──────────────────────────────────────────────────────────────┤
+│   SIDEBAR (kiri)    │    KONTEN UTAMA (kanan)  │
+│          │           │
+│ ▸ Dashboard     │   Berita & Kegiatan Terkini │
+│ ▸ Info PTN       │   [Search]   [Filter Jenis] │
+│ ▸ Berita & Kegiatan    │          │
+│         │   Daftar Kartu Berita Grid  │
+│ (Admin Only)     │ • 3 kolom / baris     │
+│ + Tambah Berita/Kegiatan  │ • Klik kartu → ke Detail  │
+├──────────────────────────────────────────────────────────────┤
+│        FOOTER (© 2025 Bimbel Cerdas)   │
+└──────────────────────────────────────────────────────────────┘
+  Format Grid Kartu Berita/Kegiatan
+Thumbnail Judul       Jenis   Tanggal   Status Baca
+  Img  Tryout Nasional Kegiatan 21 Mei 2025   Sudah dibaca
+  Img   Tips SNBT 2025 Berita  18 Mei 2025   Belum dibaca
+  Img  Webinar Saintek Kegiatan 11 Mei 2025 
+•  Tampilan: Grid 3 kolom.
+•  Akses:
+
+o Guest: Hanya dapat lihat 3 berita/kegiatan pertama.
+o Premium: Akses penuh ke semua konten + status baca (  /  ).
+o Admin: Akses penuh + kontrol manajemen.
+
+
+  Fitur Tambahan Khusus Admin
+•   Tombol Tambah Berita/Kegiatan → Buka form input.
+•   Aksi di tiap kartu saat hover:
+o   Edit
+o   Hapus
+
+
+  Wireframe – Halaman Detail Berita/Kegiatan (Semua Role) Elemen   Isi
+  Gambar Header utama (thumbnail besar)
+  Jenis  "Berita" atau "Kegiatan"
+  Tanggal Tanggal publikasi
+  Konten Isi lengkap artikel/kegiatan
+  Tautan Link eksternal (opsional) – bisa tautan pendaftaran, dokumen, dll.
+•  Guest dan Premium: hanya tampilan baca.
+•  Admin: bisa klik tombol Edit dari halaman ini (opsional tambahan).
+
+
+  Wireframe – Form Tambah/Edit Berita & Kegiatan (Role: Admin Only)
+  STRUKTUR UMUM
+┌──────────────────────────────────────────────────────────────┐
+│         HEADER (Admin)       │
+
+├──────────────────────────────────────────────────────────────┤
+│   SIDEBAR (Admin)   │   FORM TAMBAH / EDIT BERITA  │
+│ ▸ Dashboard     │            │
+│ ▸ Info PTN     │   Form Tambah/Edit Berita   │
+│ ▸ Berita & Kegiatan   │            │
+├──────────────────────────────────────────────────────────────┤
+│       FOOTER (© 2025 Bimbel Cerdas)    │
+└──────────────────────────────────────────────────────────────┘
+  Elemen Form & Komponen Input
+Komponen       Tipe Input    Keterangan
+  Judul        Text Input    Judul utama berita/kegiatan
+  Tanggal Publikasi  Date Picker   Tanggal tampil
+  Jenis         Dropdown    Opsi: Berita / Kegiatan
+
+  Thumbnail     Upload Gambar Format: JPG/PNG, preview tersedia
+  Konten/Deskripsi  Rich Text Editor Support: tebal, miring, link
+  Link Eksternal (ops) URL Input    Tautan pendaftaran / informasi tambahan
+  Contoh Tampilan Form
+  Judul:  [ Tryout Nasional Gratis 2025   ]
+  Tanggal: [ 21 / 05 / 2025   ]
+  Jenis:  [ Kegiatan   ]
+  Thumbnail: [ Pilih File ] ✓ tryout-banner.jpg
+  Konten:
+┌────────────────────────────────────────────┐
+| [ Editor RichText: isi, link, bold, etc ] |
+
+└────────────────────────────────────────────┘
+  Link:  [ https://link-pendaftaran.com ]
+
+
+  Tombol Aksi Tombol  Fungsi
+  Simpan Simpan ke database
+  Reset  Kosongkan semua field
+  Batal  Kembali ke halaman daftar Berita & Kegiatan
+
+
+  Validasi & Fitur Tambahan
+•  Semua field wajib diisi, kecuali link (opsional).
+•  Validasi file gambar: .jpg / .png / .webp, max 1MB.
+•  Otomatis preview link jika diisi.
+•  Redirect kembali ke halaman utama setelah simpan.
+
+Berikut adalah versi yang telah diperbaiki dan disempurnakan dari Wireframe Deskriptif – Daftar Pengguna & Pengelolaan Akun (Admin Panel) sesuai permintaan Anda:
+
+
+  Wireframe – Daftar Pengguna & Pengelolaan Akun (Admin Panel)
+
+
+  STRUKTUR UMUM
+┌────────────────────────────────────────────────────────────────────────────┐
+│           HEADER (Topbar Admin)        │
+├────────────────────────────────────────────────────────────────────────────
+┤
+│   SIDEBAR (Admin)   │      KONTEN UTAMA      │
+│ ▸ Dashboard     │   Daftar Pengguna & Pengelolaan Akun   │
+│ ▸ Manajemen Akun     │                │
+│ ▸ Info PTN      │                │
+│ ▸ Berita & Kegiatan   │                │
+├────────────────────────────────────────────────────────────────────────────
+┤
+│           FOOTER             │
+│ © 2025 Bimbel Cerdas | Admin Panel | Logout          │
+└────────────────────────────────────────────────────────────────────────────┘
+
+
+  KONTEN UTAMA – Tabel Daftar Pengguna
+  Tabel Data Pengguna
+
+N Nama
+Email      Role   Tgl Daftar
+o Lengkap
+Terakhir Login
+Status
+Aksi
+Akun
+⏻
+Aktif/Nonak tif
+
+
+Fadli
+1 Ramadh an
+fadli@email.co m
+Premiu m
+10/05/20
+25
+21/05/20
+25
+
+Aktif
+[  ][  ][
+  ]
+  (switch aktif)
+
+
+Lina
+2
+Pratiwi
+lina@email.co m
+Guest
+08/05/20
+25
+20/05/20
+25
+Aktif
+[  ][  ][
+  ]
+
+
+Siti Nurul nurul@email.c
+3
+Admin
+01/05/20
+–
+Nonakt [  ][  ][
+
+Azmi   om
+25            if      ]
+(nonaktif)
+  Kolom baru:
+  Switch On/Off (  /  ) di kolom paling kanan → langsung mengaktifkan/nonaktifkan akun tanpa harus klik tombol Edit.
+
+
+  Filter & Fitur Pencarian
+•   Cari Pengguna: Input text + tombol cari
+•   Filter Role: Dropdown (Semua, Guest, Premium, Admin)
+•   Filter Status: Dropdown (Aktif, Nonaktif)
+•   Filter Tanggal Daftar: Range date picker
+•   Filter Terakhir Login (Opsional)
+
+
+  Aksi per Pengguna Ikon   Fungsi
+     Lihat Detail Akun (riwayat login, dsb)
+
+     Edit Role & Informasi Dasar
+     Hapus Akun (konfirmasi permanen)
+
+Ikon  Fungsi
+  /  Langsung aktif/nonaktif akun via toggle
+
+
+  Tambah Akun Manual (Opsional)
+  Tambah Akun Baru (Admin Input Manual)
+•  Input: Nama Lengkap, Email
+•  Pilih Role: Admin / Premium / Guest
+•  Status Awal: Aktif / Nonaktif
+•  Tombol: [  Simpan] [  Batal]
+
+
+  Fitur Khusus Keamanan Admin
+•   Notifikasi perubahan role / status pengguna
+•   Log aktivitas pengguna (opsional)
+•   Proteksi penghapusan akun Admin oleh Admin lain
+
+
+  UX / UI Catatan Tambahan
+•  Tooltip untuk ikon aksi saat hover (  = "Lihat",   = "Edit",   = "Hapus")
+•  Warna status akun:
+o Aktif: Hijau
+o Nonaktif: Merah
+•  Role badge warna:
+o Admin (merah)
+o Premium (biru)
+o Guest (abu-abu)
+
+Berikut adalah lanjutan wireframe deskriptif lengkap untuk ketiga bagian:
+
+
+  1. Halaman Detail Pengguna (  )
+  STRUKTUR UMUM
+┌────────────────────────────────────────────────────────────────────────────┐
+│           HEADER (Topbar Admin)        │
+├────────────────────────────────────────────────────────────────────────────
+┤
+│   SIDEBAR (Admin)   │      KONTEN UTAMA      │
+│ ▸ Dashboard     │   Detail Pengguna          │
+│ ▸ Manajemen Akun     │                │
+│ ▸ Info PTN      │                │
+│ ▸ Berita & Kegiatan   │                │
+├────────────────────────────────────────────────────────────────────────────
+┤
+│           FOOTER             │
+│ © 2025 Bimbel Cerdas | Admin Panel | Logout          │
+└────────────────────────────────────────────────────────────────────────────┘
+  KONTEN UTAMA – Detail Pengguna Label        Nilai
+  Nama Lengkap Fadli Ramadhan
+  Email      fadli@email.com
+  Role      Premium
+  Tanggal Daftar 10 Mei 2025
+
+Label        Nilai
+
+  Status Akun    Aktif /   Nonaktif (badge status)
+  Login Terakhir 21 Mei 2025, 10:30 WIB
+  Riwayat Login (jika tersedia)
+•  21 Mei 2025 – 10:30 WIB (Chrome – Jakarta)
+•  20 Mei 2025 – 16:45 WIB (Mobile – Bandung)
+  Tombol Aksi:
+•  [  Ubah Role/Status]
+•  [  Nonaktifkan Akun] / [  Aktifkan Akun]
+•  [  Hapus Akun]
+
+
+  2. Form Tambah / Edit Akun
+  KONTEN UTAMA – Form Tambah/Edit Akun Komponen Form Tipe Input
+  Nama Lengkap Input Text
+  Email      Input Email
+  Role      Dropdown (Admin / Premium / Guest)
+  Status Akun  Dropdown (Aktif / Nonaktif)
+
+  Tanggal Daftar Auto-generated (saat tambah akun)
+
+
+  Tampilan Form Tambah
+   Nama: [                  ]
+   Email: [                  ]
+
+  Role: [ Premium ⏷ ]
+  Status: [ Aktif ⏷ ]
+
+
+[  Simpan] [  Batal]
+  Tampilan Edit mirip, tapi data sudah terisi.
+Email tidak bisa diubah untuk keamanan.
+  Validasi Otomatis:
+•  Email unik
+•  Field wajib diisi
+•  Role hanya dipilih dari dropdown
+
+
+  3. Laporan Aktivitas / Riwayat Login User
+  KONTEN UTAMA – Tabel Riwayat Aktivitas (Per User)
+No Tanggal & Waktu     Aktivitas            Lokasi / Device
+1  21 Mei 2025, 10:30 WIB Login Berhasil         Chrome – Jakarta
+2  20 Mei 2025, 16:45 WIB Ganti Role ke Premium    Admin – Panel
+3  20 Mei 2025, 16:30 WIB Login Gagal (Password Salah) Mobile – Bandung
+4  19 Mei 2025, 13:00 WIB Logout             Chrome – Jakarta
+  Fitur Filter Aktivitas:
+•  Range tanggal
+•  Jenis aktivitas (Login, Edit, Nonaktif, Gagal Login, dsb)
+•  Lokasi/IP (opsional)
+
+
+  Fitur Tambahan Keamanan (Khusus Admin)
+•  Akses ke riwayat login hanya untuk Admin
+
+•  Log diatur hanya menyimpan aktivitas 30 hari terakhir (untuk efisiensi)
+•  Admin tidak bisa menghapus log milik sendiri
+
+Berikut adalah versi yang telah diperbaiki dan disempurnakan dari Wireframe Deskriptif – Manajemen Kelas (Admin Panel), mencakup semua saran perbaikan:
+
+
+  Wireframe – Manajemen Kelas (Admin Panel) [Versi Revisi]
+
+
+  STRUKTUR UMUM
+┌────────────────────────────────────────────────────────────────────────────┐
+│           HEADER (Topbar Admin)        │
+├────────────────────────────────────────────────────────────────────────────
+┤
+│   SIDEBAR (Admin)   │      KONTEN UTAMA      │
+│ ▸ Dashboard     │   Manajemen Kelas          │
+│ ▸ Manajemen Akun    │ - Tabel Kelas           │
+│ ▸ Manajemen Kelas    │ - Form Tambah/Edit Kelas       │
+│ ▸ Info PTN      │ - Detail Kelas          │
+│ ▸ Berita & Kegiatan   │                │
+├────────────────────────────────────────────────────────────────────────────
+┤
+│           FOOTER             │
+│ © 2025 Bimbel Cerdas | Admin Panel | Logout          │
+└────────────────────────────────────────────────────────────────────────────┘
+
+
+  KONTEN UTAMA – Tabel Daftar Kelas
+  Tabel Data Kelas
+
+No Nama Kelas Jumlah Siswa Dibuat Oleh Tanggal Dibuat Status  Aksi
+1  Kelas SNBT A 32       Admin    20 Mei 2025  Aktif   [  ][  ][  ]
+2  Kelas Intensif 45       Admin    21 Mei 2025  Nonaktif [  ][  ][  ]
+…  …        …        …       …         …     …
+  Filter & Pencarian
+•   Cari Nama Kelas: Input + Tombol Cari
+•   Filter Tanggal Dibuat: Range Date Picker
+•   Filter Pembuat Kelas: Dropdown Admin
+•   Filter Status Kelas: Dropdown (Semua, Aktif, Nonaktif)
+•   Total Kelas: Ditampilkan di atas tabel
+
+
+  FORM TAMBAH / EDIT KELAS
+  Form Tambah Kelas
+|   Nama Kelas   : [                  ] (wajib)
+|  Kode Kelas  : [AUTO-GENERATED] (bisa edit manual)
+|   Tambah Siswa  : [  Cari & Pilih Siswa] (multiselect modal)
+|  Preview Anggota :
+- Fadli Ramadhan (fadli@email.com) [  ]
+- Lina Pratiwi (lina@email.com) [  ]
+
+
+  [Simpan]   [Batal]
+Validasi:
+•  Nama tidak boleh kosong
+•  Kode tidak boleh duplikat
+
+•  Minimal 1 siswa (opsional, tergantung kebijakan)
+
+
+  DETAIL KELAS
+Saat klik [  ] dari tabel kelas:
+  Tab 1: Info Kelas
+-  Nama Kelas: Kelas SNBT A
+-  Kode Kelas: SNBT-A-001
+-  Tanggal Dibuat: 20 Mei 2025
+-  Dibuat Oleh: Admin
+- Status: Aktif / Nonaktif [Toggle Switch]
+  Tab 2: Daftar Anggota
+No Nama Lengkap Email       Role   Aksi
+1 Fadli Ramadhan fadli@email.com Premium [Transfer][  ]
+2  Lina Pratiwi   lina@email.com Guest  [Transfer][  ]
+•   Tambah Anggota
+•   Hapus Anggota (1 atau banyak, pakai checkbox)
+•   Transfer Anggota ke Kelas Lain (per siswa atau massal)
+  Tab 3 (Opsional): Riwayat Tryout Kelas
+Tanggal Nama Tryout Rata-Rata Nilai Jumlah Siswa
+20 Mei Tryout TPS #1 71.2      32
+  Tombol Aksi Tambahan:
+•  [  Kirim Tryout ke Kelas Ini]
+  Edit Kelas
+
+Fitur sama dengan form tambah:
+•  Ubah Nama Kelas
+•  Tambah / Hapus siswa
+•  Ubah status Aktif / Nonaktif
+•  Tidak bisa ubah pembuat kelas
+
+
+  Hapus Kelas
+•   Konfirmasi dua langkah
+•   “Menghapus kelas hanya menghapus relasi, bukan akun siswa.”
+•   Tidak bisa hapus kelas berisi siswa (kecuali dikosongkan)
+
+
+  FITUR KEAMANAN
+•  Admin hanya bisa edit/hapus kelas yang ia buat (opsional)
+•  Aktivitas seperti tambah siswa / kirim tryout dicatat (log aktivitas)
+•  Aksi massal tersedia untuk hapus/transfer siswa
+•  Toggle status Aktif/Nonaktif untuk menonaktifkan kelas tanpa menghapusnya
+
+
+Berikut adalah Wireframe Deskriptif – Form Tambah/Edit Kelas (Modular) sebagai pengembangan dari sistem Manajemen Kelas di Panel Admin:
+
+
+  Wireframe – Form Tambah / Edit Kelas (Admin Panel)
+
+
+  AKSES HALAMAN
+•  Menuju dari:
+o Klik  Tambah Kelas di halaman utama manajemen kelas
+o Klik  Edit pada baris kelas di tabel
+
+
+  STRUKTUR UMUM HALAMAN
+┌─────────────────────────────────────────────────────────────┐
+│         HEADER (Topbar Admin)    │
+├─────────────────────────────────────────────────────────────┤
+│   SIDEBAR (Admin)   │    KONTEN UTAMA    │
+│ ▸ Dashboard     │ ┌────────────────────────────┐ │
+│ ▸ Manajemen Kelas    │ │  Form Tambah/Edit Kelas │ │
+│ ▸ Manajemen Akun   │ └────────────────────────────┘ │
+│ ▸ Info PTN     │           │
+│ ▸ Berita & Kegiatan  │           │
+├─────────────────────────────────────────────────────────────┤
+│        FOOTER – © 2025 Bimbel Cerdas   │
+└─────────────────────────────────────────────────────────────┘
+
+
+  FORM TAMBAH / EDIT KELAS
+  Bagian 1 – Informasi Kelas Label    Input
+Nama Kelas [                  ] (wajib)
+Kode Kelas [SNBT-A-001] (auto-generate, bisa diubah manual jika perlu) Status    [Aktif  ] [Nonaktif  ] (Radio button / Switch toggle)
+
+  Bagian 2 – Tambah Anggota Kelas
+
+Fitur             Deskripsi
+
+
+  Cari & Tambah Siswa
+Input teks + tombol cari, hasil ditampilkan dalam modal daftar pengguna
+
+
+  Daftar Siswa Terpilih
+Tabel kecil langsung di bawah form: Nama, Email, Role, [  Hapus dari daftar]
+
+
+  Tambah Massal (opsional)
+Bisa import via file .csv (Nama, Email, Role) – Fitur tambahan tahap lanjut
+
+
+  Bagian 3 – Ringkasan Data Sebelum Simpan Nama Kelas Kelas Intensif TPS 2025
+Kode Kelas  TPS-INT-025 Jumlah Siswa 35 siswa
+Status    Aktif
+
+
+  TOMBOL AKSI
+•  [  Simpan]
+•  [  Batal & Kembali]
+•  Validasi wajib:
+o Nama kelas tidak boleh kosong
+o Kode kelas tidak duplikat
+o Setidaknya 1 siswa dipilih (jika kebijakan ini diterapkan)
+•  Setelah simpan: redirect ke halaman manajemen kelas atau detail kelas
+
+
+  Fitur Keamanan & Validasi
+•  Prevent duplikasi nama/kode kelas
+
+•  Validasi siswa agar tidak tergabung di dua kelas dengan kode sama
+•  Log aktivitas: pencatatan waktu, nama admin pembuat/pengedit
+•  Akses edit dibatasi hanya untuk kelas yang dibuat oleh admin tersebut (opsional)
+
+
+  Catatan Teknis UI/UX
+•  Form bisa ditampilkan sebagai:
+o Modal popup (untuk tambah cepat)
+o Halaman penuh (untuk mode edit)
+•  Multiselect siswa dengan fitur pencarian, paginasi, dan filter role
+•  Jika data siswa banyak, gunakan infinite scroll atau paginasi di modal tambah siswa
+
+Baik! Berikut adalah update wireframe final halaman Analisis Jawaban (Admin) sesuai permintaan Anda, dengan:
+1. Penghapusan dropdown “Pilih Peserta” — digantikan dengan checkbox langsung di tabel.
+2. Penambahan filter berdasarkan Kelas.
+3. Penyesuaian teks dan alur agar tetap intuitif dan efisien.
+
+
+  Wireframe – Halaman Analisis Jawaban (Admin) – Versi Final
+
+
+  STRUKTUR UMUM
+┌────────────────────────────────────────────────────────────────────────────┐
+│           HEADER (Topbar Admin)        │
+├────────────────────────────────────────────────────────────────────────────
+┤
+│   SIDEBAR (Admin)   │      KONTEN UTAMA      │
+│ ▸ Dashboard     │     Analisis Jawaban      │
+│ ▸ Tryout       │                │
+│ ▸ History Test     │                │
+│ ▸ Laporan Nilai    │                │
+│ ▸ Raport       │                │
+│ ▸ Analisis Jawaban    │                │
+│ ▸ Rekomendasi PTN    │                │
+│ ▸ Video       │                │
+│ ▸ Info PTN      │                │
+│ ▸ Berita & Kegiatan   │                │
+│ ▸ Manajemen User & Kelas │                │
+
+├────────────────────────────────────────────────────────────────────────────
+┤
+│           FOOTER             │
+│ © 2025 Bimbel Cerdas | Admin Panel | Logout          │
+└────────────────────────────────────────────────────────────────────────────┘
+
+
+  KONTEN UTAMA: Analisis Jawaban Siswa Tryout
+  Filter & Navigasi
+Filter              Deskripsi
+  Pilih Tryout         Dropdown daftar paket tryout (misal: TO 1, TO 2, TO SNBT)
+  Pilih Subtes        Dropdown subtes dinamis (PU, PBM, Literasi...)
+  Pilih Kelas         Dropdown berdasarkan daftar kelas yang terdaftar
+  Filter Pendaftaran     Range tanggal pendaftaran siswa (opsional)
+  Jumlah Data per Halaman Pilihan: 30, 50, 100
+  Tombol [Tampilkan]    Untuk menampilkan tabel hasil jawaban
+
+
+  Tabel Jawaban Tryout Struktur Tabel:
+┌─────────────────────────────────────────────────────────────────────────────
+────────────────────────┐
+│ [☐] | Nama Peserta   | Kelas   | No. 1 | No. 2 | No. 3 | ... | No. 10      │
+│ [☑] | REISYA ZAHRA    | SNBT A   |   A  |   B  |   C  |  |   D       │
+│ [☐] | SAISA NAWRA    | SNBT A   |   B  |   A  |   C  |  |   D       │
+│ [☑] | LUTHFI RAKHMAN   | Intensif  |   D  |   B  |   C  |  |   B       │
+
+└─────────────────────────────────────────────────────────────────────────────
+────────────────────────┘
+•  [☑]: Checkbox untuk memilih peserta
+•   Jawaban benar: teks & sel hijau muda
+•   Jawaban salah: teks & sel merah muda
+•  (–) Kosong: tanda strip abu-abu
+
+
+  Opsi Tampilan Tambahan
+•  [  ] Tampilkan Highlight Jawaban
+•  Sertakan Kunci Jawaban di Kolom Atas
+•  Tampilkan Skor/Benar-total
+•  Mode Anonim (Sembunyikan Nama Peserta)
+
+
+  Ekspor Jawaban
+  Opsi Ekspor:
+•   Per Paket (Semua subtes)
+•   Per Subtes saja
+  Pilih Peserta:
+•  Ekspor untuk:  Peserta yang dipilih via checkbox
+  Format Ekspor:
+•  Excel (.xlsx), CSV (.csv), PDF (jika diperlukan)
+Tombol:
+•  [  Ekspor Data Jawaban]
+
+
+  Fitur & Keamanan Tambahan
+
+•  Peserta dapat difilter berdasarkan kelas, bukan hanya berdasarkan tryout.
+•  Ekspor hanya akan mengambil siswa yang dicentang.
+•  Scroll horizontal untuk subtes dengan soal lebih dari 10.
+•  Admin hanya dapat melihat hasil dari tryout yang telah dipublikasi.
